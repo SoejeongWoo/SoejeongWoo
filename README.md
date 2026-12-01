@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8C0FF,100:C9B6E4&height=200&section=header&text=Seojeong%20Woo&fontSize=48&fontColor=ffffff&desc=NLP%20%C2%B7%20RAG%20%C2%B7%20Knowledge%20Graph%20%C2%B7%20LLM%20Apps&descSize=18&descAlignY=68&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8C0FF,100:C9B6E4&height=200&section=header&text=Welcome%20to%20SeoJeong's%20GitHub&fontSize=40&fontColor=ffffff&desc=NLP%20%C2%B7%20RAG%20%C2%B7%20Knowledge%20Graph%20%C2%B7%20LLM%20Apps&descSize=18&descAlignY=68&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
@@ -18,6 +18,43 @@ LLM 응답이 부정확할 때 프롬프트만 고치기보다 데이터 구조�
 
 🚀 **사람의 언어로 전달합니다**
 중·고등학생 AI 교육 봉사를 운영하며 어려운 기술 개념을 눈높이에 맞는 말로 풀어 왔습니다.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-theta-black-78.vercel.app/api?username=SoejeongWoo&show_icons=true&hide_border=true&bg_color=00000000&title_color=6A7FDB&icon_color=9B8AD4&text_color=8b8b8b&v=3" width="48%"/> <img src="https://github-readme-stats-theta-black-78.vercel.app/api/top-langs/?username=SoejeongWoo&layout=compact&hide_border=true&bg_color=00000000&title_color=6A7FDB&text_color=8b8b8b&v=3" width="40%"/>
+
+</div>
+
+---
+
+## 🛠 Tech Stacks
+
+### AI / ML
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Backend / Data
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### Lang / Frameworks
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
 
@@ -150,41 +187,6 @@ Neo4j 지식 그래프  /  Pinecone 벡터 적재            ← my part (Pineco
 
 * AI 코치 답변이 개인에게 맞지 않을 때, 프롬프트를 고치기 전에 사용자 프로필과 대화 기록을 따로 저장하고 주입하는 구조로 바꿨습니다.
 
----
-
-## 🛠 Tech Stacks
-
-### AI / ML
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-### Backend / Data
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### Lang / Frameworks
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-theta-black-78.vercel.app/api?username=SoejeongWoo&show_icons=true&hide_border=true&bg_color=00000000&title_color=6A7FDB&icon_color=9B8AD4&text_color=8b8b8b&v=3" width="48%"/> <img src="https://github-readme-stats-theta-black-78.vercel.app/api/top-langs/?username=SoejeongWoo&layout=compact&hide_border=true&bg_color=00000000&title_color=6A7FDB&text_color=8b8b8b&v=3" width="40%"/>
-
-</div>
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9B6E4,100:A8C0FF&height=100&section=footer" width="100%"/>
