@@ -1,27 +1,23 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A8C0FF,100:C9B6E4&height=200&section=header&text=Seojeong%20Woo&fontSize=48&fontColor=ffffff&desc=NLP%20%C2%B7%20RAG%20%C2%B7%20Knowledge%20Graph%20%C2%B7%20LLM%20Apps&descSize=18&descAlignY=68&animation=fadeIn" width="100%"/>
+
 <div align="center">
 
-# Hi there👋
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=20&duration=3000&pause=1000&color=6A7FDB&center=true&vCenter=true&width=600&lines=%EA%B5%AC%EC%A1%B0+%EC%84%A4%EA%B3%84%EB%A1%9C+%EB%AC%B8%EC%A0%9C%EB%A5%BC+%ED%91%B8%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EC%86%8C%ED%86%B5%EC%9D%84+%EC%A4%91%EC%8B%9C%ED%95%98%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EA%B8%B0%EC%88%A0%EC%9D%84+%EC%82%AC%EB%9E%8C%EC%9D%98+%EC%96%B8%EC%96%B4%EB%A1%9C+%EC%A0%84%EB%8B%AC%ED%95%98%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90" alt="구조 설계로 문제를 푸는 개발자 · 소통을 중시하는 개발자 · 기술을 사람의 언어로 전달하는 개발자"/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-theta-black-78.vercel.app/api?username=SoejeongWoo&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d1117&v=3" /><img src="https://github-readme-stats-theta-black-78.vercel.app/api?username=SoejeongWoo&show_icons=true&theme=default&hide_border=true&v=3" width="45%"/></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-theta-black-78.vercel.app/api/top-langs/?username=SoejeongWoo&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&v=3" /><img src="https://github-readme-stats-theta-black-78.vercel.app/api/top-langs/?username=SoejeongWoo&layout=compact&theme=default&hide_border=true&v=3" width="45%"/></picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SoejeongWoo&theme=midnight-purple&hide_border=true&background=0d1117" />
-  <img src="https://streak-stats.demolab.com/?user=SoejeongWoo&theme=default&hide_border=true"/>
-</picture>
+<a href="mailto:tiande5@naver.com"><img src="https://img.shields.io/badge/tiande5@naver.com-6A7FDB?style=flat-square&logo=naver&logoColor=white"/></a>
 
 </div>
 
-## I'm Seojeong Woo
+<br/>
 
-### NLP · RAG · Knowledge Graph · LLM Apps
+🤖 **구조부터 고민합니다**
+LLM 응답이 부정확할 때 프롬프트만 고치기보다 데이터 구조와 컨텍스트 주입 방식을 먼저 봅니다. 같은 평가 세트로 여러 방법을 비교하고, 틀린 결과의 원인을 찾아 고칩니다.
 
-> **기능을 더하기 전에 구조부터 고민하는 개발자입니다.**
+🤝 **함께 만듭니다**
+팀장과 팀원 역할을 모두 경험하며 회의를 정리하고 역할을 나누는 일을 맡아 왔습니다.
 
-LLM 응답이 부정확할 때 프롬프트만 고치기보다 **데이터 구조와 컨텍스트 주입 방식**을 먼저 봅니다.
-같은 평가 세트로 여러 방법을 비교하고, 틀린 결과의 원인을 찾아 고치는 과정을 중요하게 생각합니다.
-기술을 다른 직군과 사용자가 이해할 수 있는 말로 전달하는 일도 좋아합니다.
-
-📫 tiande5@naver.com
+🚀 **사람의 언어로 전달합니다**
+중·고등학생 AI 교육 봉사를 운영하며 어려운 기술 개념을 눈높이에 맞는 말로 풀어 왔습니다.
 
 ---
 
@@ -180,3 +176,15 @@ Neo4j 지식 그래프  /  Pinecone 벡터 적재            ← my part (Pineco
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-theta-black-78.vercel.app/api?username=SoejeongWoo&show_icons=true&hide_border=true&bg_color=00000000&title_color=6A7FDB&icon_color=9B8AD4&text_color=8b8b8b&v=3" width="48%"/> <img src="https://github-readme-stats-theta-black-78.vercel.app/api/top-langs/?username=SoejeongWoo&layout=compact&hide_border=true&bg_color=00000000&title_color=6A7FDB&text_color=8b8b8b&v=3" width="40%"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9B6E4,100:A8C0FF&height=100&section=footer" width="100%"/>
